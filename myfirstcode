@@ -1,0 +1,15 @@
+temperature = 30
+
+if temperature > 35:
+    print("It is very hot.")
+elif temperature >= 20:
+    print("The weather is pleasant.")
+else:
+    print("It is cold.")temperature = 30
+
+if temperature > 35:
+    print("It is very hot.")
+elif temperature >= 20:
+    print("The weather is pleasant.")
+else:
+    print("It is cold.")
